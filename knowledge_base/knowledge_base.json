@@ -1,0 +1,607 @@
+{
+  "Shopease_Knowledge_Base": [
+    {
+      "section": "Getting Started & Account Management",
+      "categories": [
+        {
+          "category_name": "Account Setup & Login",
+          "qa_pairs": [
+            {
+              "question": "How do I create a new Shopease account?",
+              "answer": "You can create a Shopease account in two ways: 1) Download the Shopease app from the iOS App Store or Google Play Store and tap 'Sign Up'. 2) Visit our website and click 'Register'. You will need to provide your email address or phone number, create a secure password, and verify your identity through a one-time code (OTP) sent to your email/phone."
+            },
+            {
+              "question": "I forgot my password. How can I reset it?",
+              "answer": "On the login screen, tap 'Forgot Password?'. Enter the email address or phone number associated with your account. We will send you a secure link (via email) or an OTP (via SMS) to reset your password. Follow the instructions to create a new, strong password."
+            },
+            {
+              "question": "Can I use social media accounts to log in?",
+              "answer": "Yes, for your convenience, Shopease supports logging in with your Google, Facebook, or Apple ID. The first time you do this, you'll be prompted to complete your profile and agree to our Terms of Service. You can link or unlink these social accounts from your 'Account Settings'."
+            },
+            {
+              "question": "How do I update my email address or phone number?",
+              "answer": "Go to 'My Account' > 'Profile Settings' > 'Contact Information'. Select the field you wish to update. You will be required to verify the new email or phone number with an OTP for security purposes. Your old contact information will be replaced upon successful verification."
+            },
+            {
+              "question": "How do I delete my Shopease account?",
+              "answer": "To delete your account, go to 'My Account' > 'Settings' > 'Account Status' and select 'Delete Account'. Please note: This action is permanent and irreversible. All your personal data, order history, wishlists, and saved payment methods will be erased. You must resolve any pending orders or refunds before deletion is possible."
+            },
+            {
+              "question": "Why is my account temporarily locked?",
+              "answer": "Accounts are temporarily locked after multiple failed login attempts to protect your security. The lock typically lasts for 30 minutes. You can use the 'Forgot Password' feature to reset your password and regain access, or wait for the lockout period to expire. If the problem persists, contact customer support."
+            },
+            {
+              "question": "Can I have multiple Shopease accounts?",
+              "answer": "Yes, you can have multiple accounts, but each must be associated with a unique email address or phone number. However, to prevent abuse of promotional offers, we limit one new-user discount per household or payment method."
+            },
+            {
+              "question": "How do I change my account's preferred language or currency?",
+              "answer": "Navigate to 'My Account' > 'Settings' > 'App Preferences'. Here you can change the app's display language and your default currency for viewing prices. Note that the final transaction currency is determined by your payment method and the seller's location."
+            },
+            {
+              "question": "What is two-factor authentication and how do I enable it?",
+              "answer": "Two-factor authentication (2FA) adds an extra layer of security to your account. When enabled, you'll need to enter a verification code from your authenticator app or SMS in addition to your password. Enable it in 'My Account' > 'Security' > 'Two-Factor Authentication'."
+            },
+            {
+              "question": "How do I merge two Shopease accounts?",
+              "answer": "Account merging is not automated for security reasons. Please contact customer support with both account email addresses/phone numbers. You'll need to verify ownership of both accounts, and we can manually transfer order history and wallet balances to your preferred account."
+            }
+          ]
+        },
+        {
+          "category_name": "App Features & Navigation",
+          "qa_pairs": [
+            {
+              "question": "What is the 'Quick Buy' feature?",
+              "answer": "The 'Quick Buy' feature allows you to repurchase items you've bought before with a single click. It bypasses the cart and uses your default shipping address and payment method. You can find it in 'My Orders' by tapping on a previous order and selecting 'Buy Again'."
+            },
+            {
+              "question": "How do I use the personalized recommendations feed?",
+              "answer": "Your personalized feed on the Shopease homepage is powered by your browsing history, past purchases, items in your wishlist, and what you've rated. The more you use Shopease, the better your recommendations become. You can fine-tune it by clicking 'Not Interested' on specific recommendations."
+            },
+            {
+              "question": "How do I add items to my Wishlist?",
+              "answer": "To add an item to your Wishlist, simply tap the heart icon on the product's image. You can view and manage all your saved items by going to 'My Account' and selecting 'My Wishlist'. From there, you can move items to your cart or remove them."
+            },
+            {
+              "question": "Where can I find my previously viewed items?",
+              "answer": "Your browsing history is saved in 'My Account' > 'Recently Viewed'. This allows you to easily find products you were considering without having to search for them again. You can also clear your history from this page."
+            },
+            {
+              "question": "How do I enable push notifications for sales and updates?",
+              "answer": "You can manage notifications in 'My Account' > 'Settings' > 'Notifications'. Here, you can toggle on/off alerts for order updates, price drops on wishlisted items, promotional sales, and new feature announcements. Ensure that push notifications are enabled for the Shopease app in your device's system settings."
+            },
+            {
+              "question": "What is the 'Smart Cart' feature?",
+              "answer": "The Smart Cart automatically applies the best available promotion or discount code to the items in your cart. It also warns you if adding an item will make another promotion invalid, helping you get the best possible deal without manually comparing codes."
+            },
+            {
+              "question": "How do I use the 'Share Cart' function?",
+              "answer": "The 'Share Cart' function, located in your shopping cart, generates a link that you can send to friends or family. This is useful for getting opinions on items or for creating a shared list for group gifts. The recipient can see the items but cannot checkout from the shared link."
+            },
+            {
+              "question": "What are the differences between the mobile app and website?",
+              "answer": "The core shopping experience is identical. However, the mobile app offers exclusive app-only deals, push notifications, biometric login, and offline viewing of recent products. The website may have some advanced filtering options better suited for desktop use."
+            },
+            {
+              "question": "How do I use voice search to find products?",
+              "answer": "In the Shopease app, tap the microphone icon in the search bar. You can speak product names, categories, or brands. Ensure your device has microphone permissions enabled for Shopease. This feature is currently available in English, Hindi, and Spanish."
+            },
+            {
+              "question": "What accessibility features does Shopease offer?",
+              "answer": "Shopease supports screen readers (VoiceOver on iOS, TalkBack on Android), high contrast mode, larger text sizes, and voice control. These can be configured in 'My Account' > 'Settings' > 'Accessibility'. We continuously work to improve accessibility for all users."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Ordering & Payments",
+      "categories": [
+        {
+          "category_name": "Placing an Order",
+          "qa_pairs": [
+            {
+              "question": "How do I add or remove items from my shopping cart?",
+              "answer": "To add an item, select the desired size/color and tap 'Add to Cart'. To view your cart, tap the cart icon. To remove an item, go to your cart, find the item, and tap the 'Remove' or trash can icon next to it. You can also adjust the quantity using the '+' and '-' buttons."
+            },
+            {
+              "question": "Can I modify my order after I've checked out?",
+              "answer": "Unfortunately, you cannot modify an order (change address, add/remove items) once payment is confirmed, as our system immediately begins processing it. If you need to make a change, you must cancel the order (if it hasn't shipped) and place a new one. For urgent issues, contact customer support immediately."
+            },
+            {
+              "question": "What does it mean if an item is 'Out of Stock'?",
+              "answer": "An 'Out of Stock' status means the seller currently has no available units of that product. You will be unable to add it to your cart. You can often tap a 'Notify Me When Available' button to receive an alert if the item is restocked."
+            },
+            {
+              "question": "How do I use a discount code or apply a gift card?",
+              "answer": "During checkout, before the final payment step, you will see a field labeled 'Apply Discount Code' or 'Gift Card & Vouchers'. Enter your code there and tap 'Apply'. The discount or gift card balance will be reflected in your order total. Only one promotional code can typically be used per order."
+            },
+            {
+              "question": "What is the Shopease 'Express Checkout' option?",
+              "answer": "Express Checkout allows you to complete your purchase in one tap if you have a default shipping address and payment method saved. It uses your saved preferences and does not require you to go through the multiple steps of the standard checkout process."
+            },
+            {
+              "question": "Why was my discount code not applied?",
+              "answer": "Discount codes may fail if: 1) The code has expired. 2) The code does not apply to the items in your cart (e.g., a brand-specific code used on other brands). 3) The order subtotal does not meet the minimum spend requirement. 4) The code has already been used and is single-use. Check the code's terms and conditions for details."
+            },
+            {
+              "question": "Can I pre-order an item that is not yet released?",
+              "answer": "Yes, some sellers offer pre-orders. The product page will clearly state 'Pre-order' and provide an estimated dispatch or release date. Your payment will be processed at the time of order, and the item will be shipped on or after the release date."
+            },
+            {
+              "question": "How do I create a bulk order for my business?",
+              "answer": "For bulk orders (typically 10+ units of the same item), contact our business sales team at business@shopease.com or call our business helpline. Bulk orders may qualify for volume discounts and specialized shipping options not available for regular consumer orders."
+            },
+            {
+              "question": "What is a 'group buy' and how does it work?",
+              "answer": "Group buys allow multiple users to combine orders to reach quantity-based discounts. The creator sets a target quantity and deadline. If the target is met by the deadline, all participants get the discounted price. If not, the order is canceled and payments are refunded."
+            },
+            {
+              "question": "Can I schedule an order for future delivery?",
+              "answer": "Yes, for eligible products you can select 'Schedule Delivery' during checkout. You can choose a delivery date up to 30 days in the future. This is useful for gifts, recurring supplies, or when you'll be available to receive the package."
+            }
+          ]
+        },
+        {
+          "category_name": "Payment Methods",
+          "qa_pairs": [
+            {
+              "question": "What payment methods does Shopease accept?",
+              "answer": "Shopease accepts a wide range of payment methods including Credit/Debit Cards (Visa, MasterCard, American Express), UPI (Google Pay, PhonePe, Paytm, etc.), Net Banking, Digital Wallets, and Cash on Delivery (COD) where available."
+            },
+            {
+              "question": "Is my payment information secure on the app?",
+              "answer": "Absolutely. Shopease uses industry-standard SSL (Secure Sockets Layer) encryption to protect your data. We are PCI-DSS compliant, meaning we do not store your full card details on our servers. For added security, we partner with certified payment gateways to process all transactions."
+            },
+            {
+              "question": "My payment failed, but I was charged. What should I do?",
+              "answer": "This is usually a temporary authorization hold from your bank, not an actual charge. It will be reversed within 1-7 business days, depending on your bank. If the amount is not reversed after this period, please contact our customer support with your bank transaction ID and order details for assistance."
+            },
+            {
+              "question": "How do I save or update my payment details?",
+              "answer": "You can manage saved payment methods in 'My Account' > 'Payments' > 'Saved Payment Methods'. Here you can add new cards or UPI IDs, set a default payment method, or remove old ones. For security, you may need to verify your identity to make changes."
+            },
+            {
+              "question": "Do you offer Cash on Delivery (COD)?",
+              "answer": "Yes, Cash on Delivery is available for most orders and pin codes. The availability will be shown during checkout before you place your order. Please note that there may be an order value limit for COD, and it is not available for some high-value or electronic items."
+            },
+            {
+              "question": "What is Shopease Wallet and how do I use it?",
+              "answer": "The Shopease Wallet is a digital wallet within the app where you can store money from refunds, promotional cashback, or by adding funds manually. During checkout, you can select 'Shopease Wallet' as a payment method to use your balance. Wallet funds are non-transferable and cannot be withdrawn as cash."
+            },
+            {
+              "question": "Why was my Cash on Delivery order not available?",
+              "answer": "COD might be unavailable due to: 1) Your delivery pin code being in a high-risk area. 2) The order value exceeding the COD limit. 3) The specific product category (e.g., high-end electronics) not being eligible for COD. We recommend using an online payment method in such cases."
+            },
+            {
+              "question": "Can I pay with international credit cards?",
+              "answer": "Yes, we accept major international credit cards. However, the transaction will be processed in local currency, and your bank may charge foreign transaction fees. The final amount in your card's currency will depend on the exchange rate at the time of processing."
+            },
+            {
+              "question": "What is 'Buy Now, Pay Later' and how do I use it?",
+              "answer": "Shopease partners with BNPL providers to let you split your payment into interest-free installments. Select your preferred BNPL provider at checkout, complete a quick eligibility check, and choose your installment plan. You'll make the first payment immediately and the rest as scheduled."
+            },
+            {
+              "question": "Why was my card payment declined?",
+              "answer": "Common reasons for card decline include: 1) Insufficient funds 2) Incorrect CVV or expiration date 3) Card not enabled for international/online transactions 4) Bank's fraud protection triggered the transaction 5) Daily transaction limit exceeded. Contact your bank for specific decline reasons."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Shipping & Delivery",
+      "categories": [
+        {
+          "category_name": "Tracking & Status",
+          "qa_pairs": [
+            {
+              "question": "How can I track my Shopease order?",
+              "answer": "You can track your order in real-time by going to 'My Account' > 'My Orders' and selecting the order you want to track. This will show you the detailed timeline: Order Confirmed, Shipped, Out for Delivery, and Delivered. You will also receive SMS/email notifications at key stages."
+            },
+            {
+              "question": "What are the different shipping options and their costs?",
+              "answer": "Shipping options vary by seller and location. Common options include: 1) Standard Delivery (3-7 business days, often free over a minimum order value), 2) Express Delivery (1-3 business days, has a fee), and 3) Same-Day Delivery (available in select metros for eligible items). The exact options and costs will be displayed at checkout."
+            },
+            {
+              "question": "How long does shipping usually take?",
+              "answer": "Standard shipping typically takes 3 to 7 business days. Express shipping takes 1 to 3 business days. These timelines start from the moment the order is dispatched from the seller's warehouse and can be affected by weather, holidays, and your location."
+            },
+            {
+              "question": "What if my tracking status hasn't updated in several days?",
+              "answer": "If the tracking information is stale for more than 2-3 days, it could indicate a delay in the logistics network. First, check the carrier's website directly using the provided tracking number. If there's no update, contact Shopease customer support, and we will investigate with the delivery partner."
+            },
+            {
+              "question": "My order shows as delivered, but I haven't received it.",
+              "answer": "First, check with your household members, neighbors, or building security. Check the delivery photo or proof of delivery if provided in the tracking. If you still cannot locate the package, contact our customer support within 48 hours of the 'delivered' status. We will contact the delivery agent to verify the location."
+            },
+            {
+              "question": "Can I get a specific delivery time slot?",
+              "answer": "For Express and Same-Day deliveries in certain areas, you may be able to select a preferred time slot (e.g., 10 AM - 1 PM) during checkout or after the order is shipped via the tracking page. This feature's availability depends on the delivery partner servicing your area."
+            },
+            {
+              "question": "What does 'Delivery Attempt Failed' mean?",
+              "answer": "This status indicates the delivery agent visited your address but couldn't complete the delivery. Common reasons include: nobody available to receive, incorrect address, access restrictions, or recipient refused the package. The agent will typically attempt redelivery 1-2 more times."
+            },
+            {
+              "question": "How do I contact the delivery driver directly?",
+              "answer": "Once your order is 'Out for Delivery', the tracking page will often display the delivery agent's name and a direct contact number. You can use this to coordinate delivery timing or provide specific delivery instructions."
+            }
+          ]
+        },
+        {
+          "category_name": "Shipping Issues",
+          "qa_pairs": [
+            {
+              "question": "Can I change my delivery address after the order has shipped?",
+              "answer": "Once an order is shipped, we cannot guarantee an address change as the package is already in transit with the delivery partner. You must contact customer support immediately. We will attempt to reroute the package, but this is not always possible and may result in a failed delivery and return to the seller."
+            },
+            {
+              "question": "Do you offer international shipping?",
+              "answer": "Currently, Shopease only ships to addresses within the country. We do not offer international shipping."
+            },
+            {
+              "question": "What happens if I miss a delivery attempt?",
+              "answer": "The delivery agent will typically attempt delivery 1-2 more times on subsequent days. After failed attempts, the package will be returned to the nearest hub, and you will be notified. You may be able to call the delivery agent to schedule a re-delivery or pick it up from the hub. If not, the order will be returned to the seller, and a refund will be initiated."
+            },
+            {
+              "question": "Why is my order shipment delayed?",
+              "answer": "Delays can occur due to unforeseen circumstances such as logistical bottlenecks, adverse weather conditions, national holidays, or incomplete address details. You will be notified via SMS/email if there is a significant delay. We appreciate your patience in such situations."
+            },
+            {
+              "question": "What does 'Shipment on Hold' mean?",
+              "answer": "A 'Shipment on Hold' status usually means the delivery partner is awaiting action from you, such as confirming a delivery time slot, or there is an address issue requiring clarification. Check the tracking details for specific instructions or contact the delivery partner directly using the number provided."
+            },
+            {
+              "question": "Can I pick up my order from a local store or locker?",
+              "answer": "Yes, Shopease offers pickup points in partnership with local stores and secure locker locations. During checkout, select 'Pickup Point' as your delivery option and choose your preferred location. You'll receive a pickup code when your order is ready for collection."
+            },
+            {
+              "question": "What are the shipping options during holiday seasons?",
+              "answer": "During peak seasons, we introduce special holiday shipping with guaranteed delivery dates (for an additional fee). We also extend customer support hours and provide regular updates about potential delays due to high volume. Check our holiday shipping announcement page for current options."
+            },
+            {
+              "question": "Do you ship to PO boxes or military addresses?",
+              "answer": "We can ship to PO boxes for items that fit within size restrictions. For military addresses, we offer specialized shipping with additional documentation. Please contact customer support before placing such orders to ensure we can accommodate your specific requirements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Returns, Refunds, & Exchanges",
+      "categories": [
+        {
+          "category_name": "Policy & Process",
+          "qa_pairs": [
+            {
+              "question": "What is the Shopease return policy?",
+              "answer": "Our standard return policy allows you to return most items within 30 days of delivery. Items must be unused, in their original packaging, with all tags and accessories intact. Some products like innerwear, personalized items, and perishables are non-returnable for hygiene reasons. Please check the product page for category-specific policies."
+            },
+            {
+              "question": "How do I start a return or exchange request?",
+              "answer": "Go to 'My Account' > 'My Orders'. Select the order containing the item you wish to return/exchange. Click on 'Return/Replace Item', select the reason from the dropdown menu, and submit your request. You will receive approval and a return shipping label (if applicable) via email within 24 hours."
+            },
+            {
+              "question": "Who pays for return shipping?",
+              "answer": "Shopease provides free return shipping for all returns that are a result of our error (wrong item, defective product, etc.). For returns based on 'Changed My Mind' or 'Size Not Fit', the return shipping cost may be deducted from your refund, unless you are a Shopease Prime member, for whom return shipping is always free."
+            },
+            {
+              "question": "Which products are non-returnable?",
+              "answer": "Non-returnable items typically include: lingerie, innerwear, swimwear; personalized or made-to-order products; perishable goods (food, flowers); digital software; audio/video recordings once opened; and items marked 'Non-Returnable' on the product page. Always check the product details before purchasing."
+            },
+            {
+              "question": "How do I exchange an item for a different size/color?",
+              "answer": "The process is similar to a return. Select 'Request Exchange' in your order details and choose the new size or color you want. If the new item is in stock, we will ship it to you once we receive the original item back. If it's out of stock, we will process a refund instead."
+            },
+            {
+              "question": "What if I received a damaged or defective product?",
+              "answer": "Do not accept the delivery if the package is visibly damaged. If you discover the damage after opening, please take photos/videos of the product and the packaging. Initiate a return immediately and select 'Damaged/Defective Item' as the reason. We will approve a free return and provide a full refund or replacement at no cost to you."
+            },
+            {
+              "question": "Can I return a gift I received?",
+              "answer": "Yes, you can return a gift. You will need the order number, which can be found on the gift receipt. The refund for gift returns will typically be issued as Shopease Store Credit to the person who initiated the return (you, the recipient)."
+            },
+            {
+              "question": "What is your return policy for electronic items?",
+              "answer": "Electronics have a 15-day return policy from delivery date. They must be returned in original condition with all accessories, manuals, and packaging. For devices with internal memory, personal data must be completely erased. There may be a restocking fee for opened electronics unless defective."
+            },
+            {
+              "question": "Can I return part of a bundled offer?",
+              "answer": "Bundle returns depend on the offer terms. If items were sold as a set at a special bundle price, typically all items must be returned together to qualify for a refund. If you keep any part of the bundle, the refund amount will be adjusted to remove the bundle discount."
+            },
+            {
+              "question": "What if I lost the original packaging?",
+              "answer": "While we prefer original packaging, we understand this happens. You can still return the item in suitable alternative packaging that protects it during transit. However, for certain fragile or high-value items, missing original packaging might result in a partial refund due to reduced resale value."
+            }
+          ]
+        },
+        {
+          "category_name": "Refunds",
+          "qa_pairs": [
+            {
+              "question": "How long does it take to process a refund?",
+              "answer": "Once we receive the returned item at our warehouse and verify its condition, the refund is processed within 3-5 business days. The time it takes for the funds to reflect in your account depends on your payment method: UPI/Wallet (24 hours), Credit/Debit Cards (5-10 business days), Net Banking (3-7 business days)."
+            },
+            {
+              "question": "Where will my refund be credited?",
+              "answer": "Refunds are always credited to the original payment method used for the order. For example, if you paid by card, the refund goes back to the same card. The only exception is for Cash on Delivery (COD) orders, where the refund is issued to your Shopease Wallet or via bank transfer upon request."
+            },
+            {
+              "question": "What is the difference between a refund and a store credit?",
+              "answer": "A refund returns the money to your original payment source (card, UPI, etc.). Store Credit is issued to your Shopease Wallet within the app. Store credit is instant and often offered as a goodwill gesture, but it can only be used for future purchases on Shopease and is non-transferable/withdrawable."
+            },
+            {
+              "question": "I received a partial refund. Why?",
+              "answer": "A partial refund can occur if: 1) You returned only some items from a multi-item order. 2) The returned item was not in its original condition, so a restocking fee was applied. 3) The original shipping cost was non-refundable. 4) A discount code was applied to the original order, and the refund value is calculated proportionally. The breakdown will be provided in your refund confirmation email."
+            },
+            {
+              "question": "The refund has been processed but I haven't received it.",
+              "answer": "After we process the refund, it can take additional time for your bank or payment provider to post it to your account. If it has been more than 10 business days since the refund was processed by Shopease, please contact your bank first. If they have no record, contact us with your refund transaction ID for further investigation."
+            },
+            {
+              "question": "Can I request a refund to a different payment method?",
+              "answer": "For security reasons, we generally cannot refund to a different payment method than the one used for purchase. This prevents fraudulent refund requests. The only exception is for expired or canceled cards, where we may issue store credit or require bank account details for transfer."
+            },
+            {
+              "question": "What is your refund policy for digital products?",
+              "answer": "Digital products like e-books, software, and digital subscriptions are generally non-refundable once accessed or downloaded, unless they are defective or don't function as described. If you haven't accessed the content, you may request a refund within 24 hours of purchase."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Product & Seller Information",
+      "categories": [
+        {
+          "category_name": "Product Details",
+          "qa_pairs": [
+            {
+              "question": "How do I find the correct size/fit for a product?",
+              "answer": "Each product page has a 'Size Chart' link. We highly recommend you refer to this chart and measure yourself, as sizes can vary between brands. For fashion items, you can also read customer reviews, which often mention if an item runs large, small, or true to size."
+            },
+            {
+              "question": "How accurate are the product images and descriptions?",
+              "answer": "We strive for high accuracy. All images and descriptions are provided by the sellers and vetted by our team. However, slight variations in color may occur due to monitor settings, and product dimensions are approximate. For the most accurate information, please read the detailed specifications and customer reviews."
+            },
+            {
+              "question": "Where can I find information about product materials and care instructions?",
+              "answer": "This information is located in the 'Product Details' or 'Specifications' section on the product page. It lists the fabric composition, care instructions (e.g., machine wash cold), and other relevant details."
+            },
+            {
+              "question": "How do I leave a review or rating for a product I purchased?",
+              "answer": "Go to 'My Account' > 'My Orders'. Find the order and tap 'Write a Review'. You can rate the product out of 5 stars, write detailed feedback, and upload photos or videos of the product. Your review helps other shoppers make informed decisions."
+            },
+            {
+              "question": "What is the 'Ask the Seller' feature?",
+              "answer": "On the product page, you can find an 'Ask the Seller' button. This allows you to post a public question about the product that the seller or other customers can answer. This is useful for getting specific information not covered in the product description."
+            },
+            {
+              "question": "Why is the product I received different from the image?",
+              "answer": "If you receive a product that is significantly different from its description or images (e.g., wrong color, different design), you have likely received the wrong or a counterfeit item. Please initiate a return immediately, selecting 'Wrong Item Received' or 'Product Not as Described'. We will investigate the seller and process a full refund."
+            },
+            {
+              "question": "How do I report an incorrect product listing?",
+              "answer": "On the product page, scroll to the bottom and click 'Report Incorrect Information'. You can specify whether the issue is with pricing, description, images, or category. Our content team will review and correct the listing if necessary."
+            },
+            {
+              "question": "What do the different stock status messages mean?",
+              "answer": "'In Stock': Available for immediate purchase. 'Only X Left': Low inventory, order soon. 'Out of Stock': Not currently available. 'Backordered': Will ship when available. 'Discontinued': No longer being manufactured. 'Available for Pre-order': Can order before release date."
+            },
+            {
+              "question": "How do I find products with specific certifications (organic, cruelty-free, etc.)?",
+              "answer": "Use the filter options on category pages to narrow by certifications. Look for filters like 'Organic Certified', 'Cruelty-Free', 'Energy Star Rated', 'Vegan', etc. You can also search for these terms directly in the search bar."
+            }
+          ]
+        },
+        {
+          "category_name": "Sellers & Authenticity",
+          "qa_pairs": [
+            {
+              "question": "How does Shopease ensure product authenticity?",
+              "answer": "Shopease has a robust seller verification process. We partner with authorized brands and distributors. For marketplace sellers, we conduct background checks and require invoices from authorized distributors. We also have a dedicated team and automated systems to detect and remove counterfeit listings, and we encourage users to report suspicious products."
+            },
+            {
+              "question": "How can I check a seller's rating and reviews?",
+              "answer": "On the product page, click on the seller's name. This will take you to their storefront, which displays their overall rating, detailed feedback scores (e.g., for product accuracy, shipping speed), and individual customer reviews."
+            },
+            {
+              "question": "What is the process for reporting a counterfeit or wrong item?",
+              "answer": "If you suspect an item is counterfeit or is not as described, go to 'My Orders', select the item, and initiate a return with the reason 'Counterfeit/Fake' or 'Wrong Item Received'. Provide clear photos as evidence. Our support team will investigate the seller, and if your claim is validated, you will receive a full refund and the seller will be penalized."
+            },
+            {
+              "question": "Are all products sold directly by Shopease?",
+              "answer": "No. Shopease operates as a hybrid marketplace. Some products are sold directly by Shopease (fulfilled by us), while others are sold by third-party sellers who use our platform. The seller's name is always displayed on the product page. Both Shopease and marketplace sellers are held to the same high standards for customer service and product quality."
+            },
+            {
+              "question": "What is Shopease's policy against counterfeit products?",
+              "answer": "Shopease has a zero-tolerance policy towards counterfeits. Sellers found listing counterfeit goods face immediate and permanent suspension from the platform, legal action, and forfeiture of their funds. We work closely with brands and law enforcement to protect our customers and intellectual property rights."
+            },
+            {
+              "question": "How do I contact a seller directly?",
+              "answer": "You can contact sellers through the 'Ask the Seller' feature on product pages, or through the 'Contact Seller' option on their storefront. For order-specific issues, it's often faster to contact Shopease customer support, as we can directly access order details and expedite resolutions."
+            },
+            {
+              "question": "What is the 'Shopease Verified' badge?",
+              "answer": "The 'Shopease Verified' badge indicates that the seller has undergone enhanced verification, maintains consistently high ratings, and has a proven track record of reliable service. These sellers are monitored more closely and typically provide better customer service."
+            },
+            {
+              "question": "Can I request products from specific sellers I trust?",
+              "answer": "Yes, you can follow your favorite sellers to get notifications when they add new products or have sales. Visit their storefront and click 'Follow'. You can also search for products and then use the 'Seller' filter to only show items from your preferred sellers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Troubleshooting & Security",
+      "categories": [
+        {
+          "category_name": "Technical Issues",
+          "qa_pairs": [
+            {
+              "question": "The app keeps crashing. What should I do?",
+              "answer": "First, try fully closing the app and reopening it. If the problem persists, ensure your app and phone operating system are updated to the latest version. If crashes continue, try uninstalling and reinstalling the Shopease app. This clears temporary data and often resolves stability issues. If the issue is still not fixed, contact support, specifying your device model and OS version."
+            },
+            {
+              "question": "Why can't I upload my profile picture/review images?",
+              "answer": "This is usually due to: 1) The file size being too large (we recommend under 5MB). 2) An unsupported file format (use JPG or PNG). 3) Weak or unstable internet connection. 4) Needing to grant the app permission to access your phone's gallery/camera. Check your device's app permissions for Shopease."
+            },
+            {
+              "question": "I am not receiving OTPs/verification codes.",
+              "answer": "First, ensure your phone has a strong signal. Check your SMS inbox and spam folder. If you still haven't received it, wait for the timer to expire and request a new code. If the problem continues, verify that the phone number/email in your account is correct. You can also try using the 'Call Me' option for OTP delivery if available."
+            },
+            {
+              "question": "How do I clear the app's cache?",
+              "answer": "On Android: Go to Phone Settings > Apps > Shopease > Storage > Clear Cache. On iOS: Offloading and reinstalling the app is the best way to clear cache. Go to Settings > General > iPhone Storage > Shopease > 'Offload App', then reinstall it. This will not delete your account data."
+            },
+            {
+              "question": "The checkout button isn't working.",
+              "answer": "This could be due to a temporary glitch or slow internet. Try: 1) Refreshing the page or restarting the app. 2) Switching from mobile data to Wi-Fi or vice versa. 3) Ensuring all mandatory fields in the checkout form are filled correctly (e.g., address pin code). 4) Clearing your app cache as described above."
+            },
+            {
+              "question": "Why are product images not loading?",
+              "answer": "This is almost always a connectivity issue. Check your internet connection. If you are on a corporate or public Wi-Fi, the network might be blocking image hosting servers. Try switching to mobile data. If the problem persists, it could be a temporary server-side issue on our end."
+            },
+            {
+              "question": "The search function is not returning relevant results.",
+              "answer": "Try these steps: 1) Check your spelling. 2) Use more specific keywords. 3) Clear your search history and app cache. 4) Use the advanced filters to narrow results. If you're searching for a specific brand or model, ensure you're using the correct terminology."
+            },
+            {
+              "question": "Why is the app using so much battery/data?",
+              "answer": "High battery or data usage can occur due to: 1) Automatic image/video loading in feed. 2) Background location services. 3) Push notifications. Adjust these in 'My Account' > 'Settings' > 'Data Saver' mode. You can also restrict background data usage for Shopease in your device settings."
+            }
+          ]
+        },
+        {
+          "category_name": "Security & Privacy",
+          "qa_pairs": [
+            {
+              "question": "What is the Shopease Privacy Policy?",
+              "answer": "Our Privacy Policy explains how we collect, use, protect, and share your personal information. It covers data related to your account, orders, browsing activity, and more. You can read the full, detailed policy by visiting the Shopease website and clicking 'Privacy Policy' at the bottom of any page."
+            },
+            {
+              "question": "How is my personal data used?",
+              "answer": "We use your data to: 1) Process your orders and provide customer service. 2) Personalize your shopping experience with recommendations. 3) Send you transactional messages (order updates) and, with your consent, promotional communications. 4) Improve our app and prevent fraud. We do not sell your personal data to third parties."
+            },
+            {
+              "question": "How does Shopease protect against fraud?",
+              "answer": "We use a multi-layered fraud detection system that analyzes transactions in real-time for suspicious patterns. This includes machine learning models, address verification systems (AVS), and manual review teams. We also encourage users to use strong passwords and enable two-factor authentication if available."
+            },
+            {
+              "question": "I suspect a fraudulent charge on my card. What do I do?",
+              "answer": "If you see an unauthorized charge from Shopease, contact us immediately with the transaction details. Simultaneously, contact your bank or card issuer to report the fraudulent transaction and block your card if necessary. We will investigate the order from our end and cooperate fully with your bank."
+            },
+            {
+              "question": "I received a suspicious call/email asking for my OTP or password.",
+              "answer": "This is a phishing attempt. Shopease representatives will NEVER ask for your password or OTP. Do not share this information with anyone. If you receive such a communication, please forward the email to our security team at `security@shopease.com` or report it via the in-app customer support immediately."
+            },
+            {
+              "question": "How do I know if a website is the real Shopease?",
+              "answer": "Always ensure you're on our official website: `https://www.shopease.com`. Check for the padlock icon in the address bar. Be wary of misspelled URLs or websites that look similar but have different domains. Download the Shopease app only from official app stores."
+            },
+            {
+              "question": "Can I opt out of personalized ads and data collection?",
+              "answer": "Yes, you can adjust your privacy preferences in 'My Account' > 'Settings' > 'Privacy Settings'. Here you can opt out of personalized advertising, limit data collection for analytics, and control whether your data is used for product recommendations. Note that some features may be limited if you opt out."
+            },
+            {
+              "question": "How do I report a security vulnerability?",
+              "answer": "If you discover a security vulnerability, please report it responsibly to our security team at `security@shopease.com`. Do not publicly disclose the issue until we've had time to address it. We run a bug bounty program and may reward researchers for responsible disclosure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Shopease Prime & Loyalty Programs",
+      "categories": [
+        {
+          "category_name": "Shopease Prime Membership",
+          "qa_pairs": [
+            {
+              "question": "What is Shopease Prime?",
+              "answer": "Shopease Prime is our premium membership program that offers benefits including free fast delivery, exclusive deals, early access to sales, unlimited video streaming, and more for a monthly or annual fee."
+            },
+            {
+              "question": "How much does Shopease Prime cost?",
+              "answer": "Prime is available as a monthly subscription for $14.99/month or an annual subscription for $139/year (which saves you about $40 compared to monthly). We occasionally offer discounted rates for students and EBT recipients."
+            },
+            {
+              "question": "What are the main benefits of Shopease Prime?",
+              "answer": "Key benefits include: Free same-day/one-day delivery on eligible items, free release-date delivery on pre-orders, Prime Video streaming, Prime Music, Prime Gaming, exclusive deals and early access to sales, free returns, and Prime Reading with rotating book selection."
+            },
+            {
+              "question": "How do I cancel my Prime membership?",
+              "answer": "You can cancel Prime by going to 'My Account' > 'Shopease Prime' > 'Manage Membership' > 'End Membership'. If you cancel within 3 days of signing up or upgrading, you can get a full refund. After that, you'll retain benefits until the end of your billing period."
+            },
+            {
+              "question": "Can I share my Prime benefits with family?",
+              "answer": "Yes, through Prime Household you can share certain benefits with one other adult and up to four teens/children in your household. The adult must have their own Shopease login but doesn't pay separately. Some benefits like digital content remain separate."
+            },
+            {
+              "question": "Is there a free trial for Shopease Prime?",
+              "answer": "Yes, new members can try Prime free for 30 days. You'll need to provide payment details, but you won't be charged if you cancel before the trial ends. You can only use one free trial per household every 12 months."
+            }
+          ]
+        },
+        {
+          "category_name": "Loyalty & Rewards",
+          "qa_pairs": [
+            {
+              "question": "What is the Shopease Rewards program?",
+              "answer": "Our free loyalty program lets you earn points on every purchase that can be redeemed for discounts on future orders. You also get birthday rewards, member-only sales, and can advance to higher tiers with additional benefits."
+            },
+            {
+              "question": "How do I earn and redeem reward points?",
+              "answer": "You earn 1 point for every $1 spent on eligible purchases. Points are automatically added to your account. Redeem points during checkout - 100 points = $1 discount. Points typically expire after 12 months of account inactivity."
+            },
+            {
+              "question": "What are the different membership tiers?",
+              "answer": "Basic (0-999 points): Standard benefits. Silver (1,000-4,999 points): Free shipping, birthday bonus. Gold (5,000+ points): All Silver benefits plus double points, dedicated support, and exclusive Gold-only deals."
+            },
+            {
+              "question": "Do reward points expire?",
+              "answer": "Yes, points expire after 12 months of account inactivity (no purchases or point redemptions). Your points balance and expiration dates are visible in 'My Account' > 'Rewards'."
+            },
+            {
+              "question": "Can I gift my reward points to someone else?",
+              "answer": "No, reward points are non-transferable and can only be used by the account holder who earned them. They cannot be combined across accounts or transferred between users."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Business & Corporate Services",
+      "categories": [
+        {
+          "category_name": "Business Accounts",
+          "qa_pairs": [
+            {
+              "question": "What is a Shopease Business account?",
+              "answer": "A Business account is designed for companies, organizations, and professionals purchasing for business use. Benefits include business-only pricing, multi-user management, tax-exempt purchasing, and detailed spending reports."
+            },
+            {
+              "question": "How do I create a Business account?",
+              "answer": "Visit `shopease.com/business` and click 'Start Your Free Trial'. You'll need to provide business information including tax ID, business address, and primary contact details. Verification typically takes 1-2 business days."
+            },
+            {
+              "question": "What are the benefits of a Business account?",
+              "answer": "Benefits include: Business-only pricing on millions of items, free shipping on orders over $50, tax-exempt purchasing (with proper documentation), multi-user account management, spending limits and approval workflows, and detailed analytics and reporting."
+            },
+            {
+              "question": "Can I add multiple users to my Business account?",
+              "answer": "Yes, Business accounts support multiple users with different permission levels: Administrators (full access), Purchasers (can place orders), Approvers (can review and approve orders), and Viewers (read-only access to orders and reports)."
+            },
+            {
+              "question": "How does tax-exempt purchasing work?",
+              "answer": "After providing your tax-exempt certificate during Business account setup, eligible purchases will automatically be processed without sales tax. You must ensure your purchases qualify under your tax-exempt status, as some items may still be taxable."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
